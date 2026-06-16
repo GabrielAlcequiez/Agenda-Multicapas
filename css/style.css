@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: hsl(206, 100%, 99%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.6rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.btn-add {
+    padding: 12px 28px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: hsl(240, 100%, 93%);
+    color: #333;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    margin-bottom: 1.5rem;
+}
+
+.btn-add:hover {
+    background: hsl(240, 100%, 88%);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    background: #fff;
+}
+
+thead tr {
+    background: hsl(240, 100%, 93%);
+}
+
+th {
+    padding: 14px 18px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #444;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    text-align: center;
+}
+
+td {
+    padding: 12px 18px;
+    font-size: 0.9rem;
+    color: #555;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background: hsl(0, 0%, 98%);
+}
+
+tbody tr:hover {
+    background: hsl(240, 100%, 97%);
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal:not(.hidden) {
+    display: flex;
+}
+
+.modal-content {
+    background: #fff;
+    border-radius: 14px;
+    padding: 2rem 2rem 1.8rem;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+    width: 90%;
+    max-width: 380px;
+    position: relative;
+    animation: fadeIn 0.2s ease;
+}
+
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #aaa;
+    transition: color 0.15s;
+    line-height: 1;
+}
+
+.modal-close:hover {
+    color: #333;
+}
+
+.modal-content h2 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 1.2rem;
+    text-align: left;
+}
+
+
+form label {
+    display: block;
+    text-align: left;
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+    margin-bottom: 14px;
+    font-family: inherit;
+}
+
+form input:focus {
+    border-color: hsl(240, 70%, 80%);
+    box-shadow: 0 0 0 3px hsla(240, 100%, 93%, 0.4);
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 11px;
+    background: hsl(240, 100%, 93%);
+    color: #333;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-family: inherit;
+    margin-top: 4px;
+}
+
+.btn-submit:hover {
+    background: hsl(240, 100%, 86%);
+}
+
+
+.hidden {
+    display: none !important;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contactos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/index.js" defer></script>
+</head>
+
+<body onload="loadContacts()">
+
+    <div class="container">
+
+        <h1>Agenda Multicapas</h1>
+        
+        <button onclick="toggleForm()" class="btn-add">+ Agregar contacto</button>
+        
+        <div id="formContainer" class="modal hidden">
+            <div class="modal-content">
+                <button onclick="toggleForm()" class="modal-close">&times;</button>
+                <h2>Nuevo contacto</h2>
+                <form method="post" id="formContact">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="nombre" required>
+
+                    <label for="lastName">Apellido</label>
+                    <input type="text" id="lastName" name="apellido" required>
+
+                    <label for="phone">Teléfono</label>
+                    <input type="text" id="phone" name="telefono" required>
+
+                    <button type="submit" class="btn-submit">Agregar</button>
+                </form>
+            </div>
+        </div>
+        
+        <div id="contactList">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Teléfono</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody"></tbody>
+            </table>
+        </div>
+        
+    </div>
+        
+</body>
+
+</html>
